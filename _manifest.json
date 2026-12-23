@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "id": "local.planner-retry",
+  "version": "1.1.0",
+  "name": "Planner 断线自动重试",
+  "plugin_type": "chat",
+  "description": "麦麦断线续聊。Planner 连接失败后自动重试，切换模型后提前检查漏答。支持手动补试，原会话已有新消息或回复时跳过。",
+  "author": {"name": "HexatomicRing", "url": "https://github.com/HexatomicRing"},
+  "license": "MIT",
+  "urls": {
+    "repository": "https://github.com/HexatomicRing/maibot-planner-retry",
+    "homepage": "https://github.com/HexatomicRing/maibot-planner-retry",
+    "documentation": "https://github.com/HexatomicRing/maibot-planner-retry/blob/main/README.md",
+    "issues": "https://github.com/HexatomicRing/maibot-planner-retry/issues"
+  },
+  "host_application": {"min_version": "1.4.11", "max_version": "1.5.0"},
+  "sdk": {"min_version": "2.24.0", "max_version": "2.99.99"},
+  "capabilities": ["maisaka.proactive.trigger"],
+  "i18n": {"default_locale": "zh-CN", "supported_locales": ["zh-CN"]}
+}

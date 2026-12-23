@@ -1,0 +1,6 @@
+__pycache__/
+config.toml
+config_back/
+*.sqlite3*
+*.db*
+.env*
